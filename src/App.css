@@ -1,0 +1,22 @@
+.carousel-img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.custom-carousel {
+  width: 80%;
+  margin-top: 40px;
+}
+
+.carousel-caption h3 {
+  background-color: rgba(0,0,0,0.6);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.carousel-caption p {
+  background-color: rgba(0,0,0,0.5);
+  padding: 8px;
+  border-radius: 5px;
+}

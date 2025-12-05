@@ -1,0 +1,110 @@
+.children-section {
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading above banner */
+.children-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.children-heading h1 {
+  font-size: 3rem;
+  color: #222;
+  margin: 0;
+}
+
+.children-heading p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Banner */
+.children-banner {
+  width: 100%;
+  height: 400px;
+  background: url("/image/aboutpic/about-child-banner.webp") no-repeat center center/cover;
+}
+
+/* Cards container */
+.children-cards {
+  width: 90%;
+  margin: -80px auto 60px auto; /* top overlap for desktop */
+}
+
+/* Cards inside slider */
+.children-cards .slick-slide {
+  padding: 0 10px; /* gap between slides */
+}
+
+/* Individual Card */
+.children-card {
+  background: linear-gradient(135deg, #07f89c, #d535e4, #e7c426, #0ae5f5);
+  padding: 25px 20px;
+  margin: 20px 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 200px;
+}
+
+.children-card h3 {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.children-card p {
+  color: white;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.children-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Slick dots override */
+.slick-dots {
+  bottom: -30px;
+}
+
+/* -----------------------------
+   RESPONSIVE FIXES
+----------------------------- */
+@media (max-width: 768px) {
+
+  .children-heading h1 {
+    font-size: 2rem;
+  }
+
+  .children-heading p {
+    font-size: 1rem;
+  }
+
+  /* Mobile Banner Fix */
+  .children-banner {
+    height: 220px !important;   /* shorter height, fully visible */
+    background-position: top center !important; /* show important top area */
+  }
+
+  /* Remove overlap on mobile */
+  .children-cards {
+    margin: 20px auto 40px auto !important;
+  }
+
+  .children-card {
+    margin: 10px;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 480px) {
+  .children-banner {
+    height: 200px !important;
+  }
+}

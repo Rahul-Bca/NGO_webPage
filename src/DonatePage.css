@@ -1,0 +1,114 @@
+/* Container */
+.donate-container {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Heading Section */
+.donate-heading {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.donate-heading h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.donate-heading p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Banner Section */
+.donate-banner {
+  width: 100%;
+  height: 600px;
+  background-image: url("/image/impactpic/contribution-page.webp");
+  background-size: cover;
+  background-position: center top;
+  position: relative;   /* IMPORTANT for desktop overlap */
+}
+
+/* Transparent Card */
+.donate-card {
+  width: 300px;
+  padding: 25px;
+  position: absolute;        /* Desktop overlap working */
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Card Title */
+.donate-card h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+/* Form Styles */
+.donate-card label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.donate-card input,
+.donate-card select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}
+
+/* Button */
+.donate-card button {
+  width: 100%;
+  padding: 12px;
+  background: #008000;
+  color: #fff;
+  font-size: 17px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-card button:hover {
+  background: #006400;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .donate-banner {
+    height: auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    /* background-position: top;   🔥 IMPORTANT FIX */
+    padding-bottom: 0;
+  }
+
+  .donate-card {
+    padding-top: 100px;
+    position: static;
+    transform: none;
+    width: 90%;
+    margin: 20px auto 0 auto;
+    padding: 22px;
+  }
+
+  .donate-heading h1 {
+    font-size: 30px;
+  }
+}
+

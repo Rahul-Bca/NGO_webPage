@@ -1,0 +1,80 @@
+/* SECTION BACKGROUND */
+.know-section {
+  background: #f5f7ff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Heading */
+.know-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+/* Row Container */
+.know-container {
+  background: linear-gradient(135deg, #07f89c, #d535e4, #0ae5f5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  border-radius: 10px;
+  margin: auto;
+}
+
+/* LEFT SIDE IMAGE */
+/* LEFT SIDE IMAGE */
+.know-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.impact-img {
+  /* padding: 10px; */
+  margin: 10px;
+  width: 100%;
+  max-width: 320px;
+  height: auto;        /* FIX: no fixed height, fully responsive */
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* RIGHT SIDE TEXT */
+.know-right {
+  flex: 1.5;
+  text-align: left;
+}
+
+.know-right p {
+    margin: 5px;
+    text-align: justify;
+  font-size: 16px;
+  line-height: 1.7;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .know-container {
+    flex-direction: column;     /* Image upar, text niche */
+    padding: 20px;
+  }
+
+  .know-left {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .impact-img {
+    max-width: 90%;            /* Mobile me perfect size */
+  }
+
+  .know-right {
+    text-align: center;
+  }
+}
+

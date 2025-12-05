@@ -1,0 +1,85 @@
+.about-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  color: #222;
+  font-weight: bold;
+}
+
+.about-subtitle {
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* ---- Slider container ---- */
+.about-slider-container {
+  width: 95%;
+  margin: 0 auto;
+}
+
+/* 👇 Ye part add kiya gaya hai spacing ke liye */
+.about-slider-container .slick-slide > div {
+  margin: 0 20px; /* left-right 20px gap => total 40px space between cards */
+}
+
+.about-slider-container .slick-list {
+  margin: 0 -20px; /* balance width to keep center alignment */
+}
+
+/* ---- Card design ---- */
+.about-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 400px;
+}
+
+/* Hover effect */
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ---- Image ---- */
+.about-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px; /* thoda rounded, circle nahi */
+  margin-bottom: 15px;
+  animation: float 2s infinite ease-in-out;
+}
+
+/* ---- Text ---- */
+.about-card h3 {
+  color: #111;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.about-card h4 {
+  color: #25d366;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  color: #555;
+  font-size: 0.95rem;
+  padding: 0 10px;
+}
+
+/* ---- Responsive Fix ---- */
+@media (max-width: 768px) {
+  .about-card {
+    height: auto;
+    padding: 25px;
+  }
+}
